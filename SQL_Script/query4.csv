@@ -1,0 +1,4 @@
+Toxicity_Score,Days_Count,Avg_Daily_Patients
+"High Toxicity (Particulate + Gas)",19,68
+"Moderate Toxicity",53,67
+"Low Toxicity",293,58
