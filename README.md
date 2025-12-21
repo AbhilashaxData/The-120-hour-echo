@@ -58,10 +58,9 @@ In February/March 2023, the data showed a massive spike in patients that the air
 ## 📂 Repository Structure
 
 ```plaintext
-├── Data/               # Raw and Processed Datasets (CPCB/HMIS-aligned)
-├── Notebooks/          # Python ETL & Time-Series Visualizations
-├── SQL_Script/        # Star Schema DDL & Complex Mining Queries
-├── Visualizations/     # High-resolution charts of the Sunday Paradox & Lag Echo
+├── Data/               # Processed Datasets (CPCB/HMIS-aligned)
+├── NOTEBOOK AND VISUALIZATIONS/          # Python ETL, Time-Series Visualizations, Star Schema DDL , High-resolution charts of the Sunday Paradox & Lag Echo
+├── SQL_Script/        # Setting up a data warehouse and Complex Mining Queries
 └── README.md           # Project Documentation
 
 ```
